@@ -1,7 +1,7 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-W = H = 1024
+W, H = 1024, 1024
 img = Image.new("RGB", (W, H), (24, 28, 48))
 d = ImageDraw.Draw(img)
 
